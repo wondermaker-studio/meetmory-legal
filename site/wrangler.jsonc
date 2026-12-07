@@ -1,0 +1,8 @@
+{
+  // Meetmory 홍보 페이지 — public/ 폴더를 그대로 올리는 정적 사이트입니다.
+  // wondermaker.studio가 같은 Cloudflare 계정에 있어서, 배포하면 아래 주소가 자동으로 연결됩니다.
+  "name": "meetmory-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" },
+  "routes": [{ "pattern": "meetmory.wondermaker.studio", "custom_domain": true }]
+}
