@@ -107,11 +107,13 @@ nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
 footer{border-top:1px solid var(--line);padding:28px max(5vw,20px) 80px;color:var(--dim);font-size:13px}
 footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 footer a{text-decoration:none}footer a:hover{color:var(--ink)}
-footer .wm{margin-left:auto}
+footer .wm{margin-left:auto;display:inline-flex;align-items:center;gap:10px}
+footer .wm img{height:26px;width:auto;opacity:.75;transition:opacity .2s}footer .wm:hover img{opacity:1}
+footer .mail b{font-weight:400;color:var(--fog);margin-right:6px}footer .mail a{color:var(--ink)}
 /* corner link to the studio */
-.studio{position:fixed;right:16px;bottom:16px;z-index:6;display:inline-flex;align-items:center;gap:8px;padding:8px 12px 8px 10px;border-radius:999px;font-size:12.5px;text-decoration:none;color:var(--fog);background:color-mix(in srgb,var(--bg) 82%,transparent);border:1px solid var(--line);backdrop-filter:blur(8px);transition:color .2s,border-color .2s}
+.studio{position:fixed;right:16px;bottom:16px;z-index:6;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;font-size:12px;text-decoration:none;color:var(--fog);background:color-mix(in srgb,var(--bg) 82%,transparent);border:1px solid var(--line);backdrop-filter:blur(8px);transition:color .2s,border-color .2s}
 .studio:hover{color:var(--ink);border-color:var(--gold)}
-.studio i{width:8px;height:8px;border-radius:50%;background:var(--gold)}
+.studio img{height:22px;width:auto;display:block;opacity:.85}.studio:hover img{opacity:1}
 @media(max-width:900px){nav .links{display:none}.lang{margin-left:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.priv .in{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.screen{min-height:0}footer .wm{margin-left:0}.studio{bottom:12px;right:12px}.btn{flex:1 1 200px;justify-content:center}}
@@ -196,12 +198,12 @@ footer .wm{margin-left:auto}
   <div class="in">
     <span class="logo" style="font-size:20px">Meetmory<b>.</b></span>
     <a href="https://wondermaker-studio.github.io/meetmory-legal/" data-i="fPriv">개인정보처리방침 · 이용약관</a>
-    <span data-i="fMail">문의 meetmory.app@gmail.com</span>
-    <a class="wm" href="https://www.wondermaker.studio">© 2026 Wonder Maker</a>
+    <span class="mail"><b data-i="fMail">문의</b><a href="mailto:meetmory.app@gmail.com">meetmory.app@gmail.com</a></span>
+    <a class="wm" href="https://www.wondermaker.studio" aria-label="Wonder Maker"><span>© 2026</span><img src="wondermaker-logo.png" alt="Wonder Maker" width="400" height="118"></a>
   </div>
 </footer>
 
-<a class="studio" href="https://www.wondermaker.studio" data-i="studio"><i></i>Wonder Maker 홈페이지 ↗</a>
+<a class="studio" href="https://www.wondermaker.studio" aria-label="Wonder Maker 홈페이지"><img src="wondermaker-logo.png" alt="Wonder Maker" width="400" height="118"><span aria-hidden="true">↗</span></a>
 
 <script>
 {
@@ -227,7 +229,7 @@ hFeat:"기억을 도와주는 작은 도구들",featSub:"필요할 때 버튼 �
 feats:[["scan","AI 명함 인식","사진 한 장이면 명함 속 글자를 읽어 연락처로 정리합니다. 여러 언어의 명함도 괜찮아요."],["pin","장소 기억","가게나 장소를 찍으면 지도에서 정확한 곳을 찾아 공식 웹사이트, 영업시간까지 함께 남깁니다."],["mic","음성 메모 통역","말로 남긴 메모를 받아 적고 내 언어로 옮겨 줍니다. 매달 일정 횟수는 무료.","Pro"],["mail","AI 후속 메일","연락처와 내가 쓴 메모를 바탕으로 다음 메일 초안을 써 줍니다. 보내기 전에 다듬기만 하면 돼요."],["globe","이름 번역 · 발음","외국 이름과 직함, 회사를 내 언어로 보여주고 읽는 법까지 알려줍니다. 다시 만났을 때 이름을 정확히 부를 수 있도록."],["qr","내 명함 공유","내 명함을 QR이나 링크로 건네면, 상대는 눌러서 바로 저장합니다. 종이 명함이 떨어져도 괜찮아요."]],
 hPriv:"내 인맥은 내 휴대폰 안에.",privP1:"Meetmory는 서버에 명함을 모아두지 않습니다. 모든 정보는 기기에 저장되고, 앱을 지우면 함께 사라집니다.",privP2:"AI 기능을 처음 쓸 때는 먼저 동의를 묻고, 설정에서 언제든 끌 수 있습니다.",privLink:"개인정보처리방침 전문 보기 →",
 plist:[["lock","기기에만 저장","명함, 메모, 사진, 음성은 내 휴대폰에 머뭅니다."],["hand","내가 고른 것만 전송","AI 기능은 누른 그 사진, 그 글자만 처리하고 바로 폐기합니다. 학습에 쓰이지 않아요."],["x","판매하지 않습니다","광고에 쓰지 않고, 프로필을 만들지 않고, 누구에게도 넘기지 않습니다."]],
-hClose:"다음 만남은, 기억하는 사람이 되어서.",fPriv:"개인정보처리방침 · 이용약관",fMail:"문의 meetmory.app@gmail.com",studio:"<i></i>Wonder Maker 홈페이지 ↗"},
+hClose:"다음 만남은, 기억하는 사람이 되어서.",fPriv:"개인정보처리방침 · 이용약관",fMail:"문의 ·"},
 en:{nHow:"How it works",nFeat:"Features",nPriv:"Privacy",h1:"Every card,<br>with the day it came from.",
 lead:"Meetmory remembers the whole moment a card changes hands: where you met, what you talked about, what you promised to send. So the next message starts itself.",
 dlA:"Download on the App Store",dlG:"Get it on Google Play",fine:"Free to start · Your data stays on your phone",
@@ -238,7 +240,7 @@ hFeat:"Small tools that help you remember",featSub:"One tap when you need them. 
 feats:[["scan","AI card scanning","One photo reads the card and files it as a contact. Cards in other languages work too."],["pin","Place memory","Snap a shop or venue and Meetmory finds the exact spot on the map, with its website and opening hours."],["mic","Voice memo translation","Speak a note; it is transcribed and translated into your language. A few free each month.","Pro"],["mail","AI follow-up email","Drafts your next email from the contact and the notes you wrote. Just polish and send."],["globe","Names and pronunciation","Shows foreign names, titles and companies in your language, and how to say them, so you get the name right next time."],["qr","Share your card","Send your card as a QR code or link; one tap saves it on their phone. Never run out of paper cards."]],
 hPriv:"Your connections stay on your phone.",privP1:"Meetmory keeps no server of business cards. Everything is stored on your device, and deleting the app deletes it all.",privP2:"Before any AI feature runs for the first time, the app asks. You can turn it off anytime in Settings.",privLink:"Read the full privacy policy →",
 plist:[["lock","Stored on your device","Cards, notes, photos and voice stay on your phone."],["hand","Only what you choose","AI features process just the photo or text you tap, then discard it. Never used for training."],["x","Never sold","Not used for ads, no profiles, never handed to anyone."]],
-hClose:"Be the one who remembers.",fPriv:"Privacy Policy · Terms of Service",fMail:"Contact meetmory.app@gmail.com",studio:"<i></i>Wonder Maker studio ↗"}
+hClose:"Be the one who remembers.",fPriv:"Privacy Policy · Terms of Service",fMail:"Contact ·"}
 };
 const svg=k=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[k]}</svg>`;
 function render(l){
