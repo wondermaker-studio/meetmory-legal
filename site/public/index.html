@@ -104,19 +104,18 @@ nav .links a{text-decoration:none}nav .links a:hover{color:var(--ink)}
 .close{text-align:center}
 .close h2{font-size:clamp(34px,4.4vw,54px);line-height:1.06;margin:0 auto 26px;max-width:16em;text-wrap:balance}
 .close .stores{justify-content:center}
-footer{border-top:1px solid var(--line);padding:28px max(5vw,20px) 80px;color:var(--dim);font-size:13px}
-footer .in{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
+footer{border-top:1px solid var(--line);padding:32px max(5vw,20px) 40px;color:var(--dim);font-size:13px}
 footer a{text-decoration:none}footer a:hover{color:var(--ink)}
-footer .wm{margin-left:auto;display:inline-flex;align-items:center;gap:10px}
-footer .wm img{height:26px;width:auto;opacity:.75;transition:opacity .2s}footer .wm:hover img{opacity:1}
-footer .mail b{font-weight:400;color:var(--fog);margin-right:6px}footer .mail a{color:var(--ink)}
-/* corner link to the studio */
-.studio{position:fixed;right:16px;bottom:16px;z-index:6;display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border-radius:999px;font-size:12px;text-decoration:none;color:var(--fog);background:color-mix(in srgb,var(--bg) 82%,transparent);border:1px solid var(--line);backdrop-filter:blur(8px);transition:color .2s,border-color .2s}
-.studio:hover{color:var(--ink);border-color:var(--gold)}
-.studio img{height:22px;width:auto;display:block;opacity:.85}.studio:hover img{opacity:1}
+footer .top{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:baseline;gap:12px 28px}
+footer .top .logo{font-size:22px}
+footer .mail{text-align:center}footer .mail b{font-weight:400;color:var(--fog);margin-right:6px}footer .mail a{color:var(--ink)}
+footer .legal{justify-self:end;text-align:right}
+footer .bottom{margin-top:32px;padding-top:24px;border-top:1px solid var(--line);text-align:center}
+footer .copy{font-size:11.5px;letter-spacing:.06em;margin:0 0 14px}
+footer .wm{display:inline-block}footer .wm img{display:block;height:34px;width:auto;opacity:.75;transition:opacity .2s}footer .wm:hover img{opacity:1}
 @media(max-width:900px){nav .links{display:none}.lang{margin-left:auto}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.priv .in{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.screen{min-height:0}footer .wm{margin-left:0}.studio{bottom:12px;right:12px}.btn{flex:1 1 200px;justify-content:center}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}.screen{min-height:0}footer .top{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}footer .legal{justify-self:center;text-align:center}.btn{flex:1 1 200px;justify-content:center}}
 @media(prefers-reduced-motion:reduce){.bc{animation:none}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -196,14 +195,18 @@ footer .mail b{font-weight:400;color:var(--fog);margin-right:6px}footer .mail a{
 
 <footer>
   <div class="in">
-    <span class="logo" style="font-size:20px">Meetmory<b>.</b></span>
-    <a href="https://wondermaker-studio.github.io/meetmory-legal/" data-i="fPriv">개인정보처리방침 · 이용약관</a>
-    <span class="mail"><b data-i="fMail">문의</b><a href="mailto:meetmory.app@gmail.com">meetmory.app@gmail.com</a></span>
-    <a class="wm" href="https://www.wondermaker.studio" aria-label="Wonder Maker"><span>© 2026</span><img src="wondermaker-logo.png" alt="Wonder Maker" width="400" height="118"></a>
+    <div class="top">
+      <span class="logo">Meetmory<b>.</b></span>
+      <span class="mail"><b data-i="fMail">문의</b><a href="mailto:meetmory.app@gmail.com">meetmory.app@gmail.com</a></span>
+      <a class="legal" href="https://wondermaker-studio.github.io/meetmory-legal/" data-i="fPriv">개인정보처리방침 · 이용약관</a>
+    </div>
+    <div class="bottom">
+      <p class="copy">© 2026 WONDER MAKER. ALL RIGHTS RESERVED.</p>
+      <a class="wm" href="https://www.wondermaker.studio" aria-label="Wonder Maker 홈페이지"><img src="wondermaker-logo.png" alt="Wonder Maker" width="400" height="118"></a>
+    </div>
   </div>
 </footer>
 
-<a class="studio" href="https://www.wondermaker.studio" aria-label="Wonder Maker 홈페이지"><img src="wondermaker-logo.png" alt="Wonder Maker" width="400" height="118"><span aria-hidden="true">↗</span></a>
 
 <script>
 {
