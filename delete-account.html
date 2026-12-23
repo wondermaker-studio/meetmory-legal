@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meetmory — Delete your account</title>
+<meta name="description" content="How to delete your Meetmory account and the data saved in it.">
+<style>
+  :root { --night: #141210; --surface: #1e1a15; --gold: #c9a15e; --white: #f7f2e6; --fog: #a89a86; --line: #33291f; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--night); color: var(--white); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.7; }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 28px 24px 96px; }
+  .logo { font-family: Georgia, "Times New Roman", serif; font-size: 28px; margin: 0 0 4px; }
+  .logo .dot { color: var(--gold); }
+  .tagline { color: var(--fog); font-size: 13px; margin: 0 0 20px; }
+  hr { border: none; border-top: 1px solid var(--gold); opacity: 0.5; margin: 0 0 28px; }
+  .lang-switch { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+  .lang-switch button { background: var(--surface); border: 1px solid var(--line); color: var(--fog); padding: 6px 14px; border-radius: 20px; font: inherit; font-size: 12.5px; cursor: pointer; }
+  .lang-switch button[aria-pressed="true"] { color: var(--gold); border-color: var(--gold); }
+  button:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 24px; line-height: 1.35; margin: 0 0 12px; }
+  .lead { color: var(--fog); font-size: 14px; margin: 0 0 28px; }
+  h2 { font-size: 16px; margin: 32px 0 8px; }
+  p, li { font-size: 14px; }
+  p { margin: 0 0 10px; }
+  ol, ul { margin: 0; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--gold); }
+  .box { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin-bottom: 14px; }
+  .box h2 { margin-top: 0; }
+  .btn { display: inline-block; margin-top: 8px; padding: 11px 18px; border-radius: 12px; background: var(--gold); color: #141210; font-weight: 700; font-size: 14px; text-decoration: none; }
+  .small { color: var(--fog); font-size: 13px; margin: 12px 0 0; }
+  footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); color: var(--fog); font-size: 11px; letter-spacing: 0.6px; text-align: center; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="logo">Meetmory<span class="dot">.</span></p>
+  <p class="tagline">Wonder Maker</p>
+  <hr>
+
+  <div class="lang-switch">
+    <button type="button" data-lang="en" aria-pressed="true">English</button>
+    <button type="button" data-lang="ko" aria-pressed="false">한국어</button>
+  </div>
+
+  <main id="en" lang="en">
+    <h1>Delete your Meetmory account</h1>
+    <p class="lead">You can delete your Meetmory account and everything saved in it at any time. Choose either way below.</p>
+
+    <div class="box">
+      <h2>1. In the app (right away)</h2>
+      <ol>
+        <li>Open Meetmory and tap <b>My Card</b>.</li>
+        <li>Tap the gear icon ⚙ at the top right.</li>
+        <li>Under <b>Account &amp; Auto Save</b>, tap <b>Delete account</b>.</li>
+        <li>Tap <b>Delete</b> to confirm.</li>
+      </ol>
+      <p class="small">If you already removed the app, you can install it again and sign in, or ask by email.</p>
+    </div>
+
+    <div class="box">
+      <h2>2. By email</h2>
+      <p>Write to us from the email address you use to sign in to Meetmory. We will check that the account is yours, delete it, and tell you when it is done, within 10 days.</p>
+      <a class="btn" href="mailto:meetmory.app@gmail.com?subject=Delete%20my%20Meetmory%20account&amp;body=Please%20delete%20my%20Meetmory%20account%20and%20the%20data%20saved%20in%20it.%0A%0AI%20sign%20in%20with%20(Google%20or%20Apple)%3A%20%0AEmail%20address%20I%20sign%20in%20with%3A%20">Request deletion by email</a>
+      <p class="small">meetmory.app@gmail.com<br>If you signed in with Apple and hid your email address, please use the app. We cannot tell which account is yours from your normal email address.</p>
+    </div>
+
+    <h2>What is deleted</h2>
+    <ul>
+      <li>Your account: name, email address, profile picture address and sign-in records</li>
+      <li>Everything saved in it: cards, notes, folders, tags, meeting times and places, your own card, photos, voice memos and their transcripts</li>
+    </ul>
+    <p class="small">This cannot be undone. Technical records and safety copies on our server are erased automatically within about 7 days.</p>
+
+    <h2>What is not deleted</h2>
+    <ul>
+      <li><b>Cards on your phone.</b> They stay until you delete them or remove the app.</li>
+      <li><b>Your Meetmory Pro subscription.</b> Apple or Google manages it, so please cancel it in the App Store or Google Play.</li>
+      <li><b>Your Google or Apple account.</b> Only your Meetmory account is deleted.</li>
+    </ul>
+
+    <h2>Deleting only some of your data</h2>
+    <p>You do not need to delete your account. Open a card in the app and tap <b>Delete this connection</b>. If you are signed in, it is also removed from your account.</p>
+
+    <p class="small"><a href="./">Privacy Policy</a></p>
+  </main>
+
+  <main id="ko" lang="ko" hidden>
+    <h1>Meetmory 계정 삭제하기</h1>
+    <p class="lead">Meetmory(미트모리) 계정과 그 안에 저장된 모든 것을 언제든 지울 수 있어요. 아래 두 가지 중 편한 방법을 고르세요.</p>
+
+    <div class="box">
+      <h2>1. 앱에서 지우기 (바로 지워져요)</h2>
+      <ol>
+        <li>Meetmory를 열고 <b>내 명함</b>을 눌러요.</li>
+        <li>오른쪽 위의 톱니바퀴 ⚙ 를 눌러요.</li>
+        <li><b>계정 · 자동 저장</b>에서 <b>계정 삭제</b>를 눌러요.</li>
+        <li><b>삭제</b>를 눌러 확인해요.</li>
+      </ol>
+      <p class="small">앱을 이미 지웠다면, 다시 설치해 로그인한 뒤 지우거나 이메일로 요청해 주세요.</p>
+    </div>
+
+    <div class="box">
+      <h2>2. 이메일로 요청하기</h2>
+      <p>Meetmory에 로그인할 때 쓰는 이메일 주소로 보내 주세요. 본인 계정이 맞는지 확인한 뒤 지우고, 10일 안에 결과를 알려 드려요.</p>
+      <a class="btn" href="mailto:meetmory.app@gmail.com?subject=Meetmory%20%EA%B3%84%EC%A0%95%20%EC%82%AD%EC%A0%9C%20%EC%9A%94%EC%B2%AD&amp;body=%EB%82%B4%20Meetmory%20%EA%B3%84%EC%A0%95%EA%B3%BC%20%EC%A0%80%EC%9E%A5%EB%90%9C%20%EC%A0%95%EB%B3%B4%EB%A5%BC%20%EC%A7%80%EC%9B%8C%20%EC%A3%BC%EC%84%B8%EC%9A%94.%0A%0A%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EB%B0%A9%EB%B2%95(Google%20%EB%98%90%EB%8A%94%20Apple)%3A%20%0A%EB%A1%9C%EA%B7%B8%EC%9D%B8%ED%95%98%EB%8A%94%20%EC%9D%B4%EB%A9%94%EC%9D%BC%20%EC%A3%BC%EC%86%8C%3A%20">이메일로 삭제 요청하기</a>
+      <p class="small">meetmory.app@gmail.com<br>Apple로 로그인하면서 이메일을 가렸다면 앱에서 지워 주세요. 평소 이메일 주소로는 어느 계정인지 알 수 없어요.</p>
+    </div>
+
+    <h2>지워지는 것</h2>
+    <ul>
+      <li>계정: 이름, 이메일 주소, 프로필 사진 주소, 로그인 기록</li>
+      <li>계정에 저장된 모든 것: 명함, 노트, 폴더, 태그, 만난 시간과 장소, 내 명함, 사진, 음성 메모와 받아쓴 글</li>
+    </ul>
+    <p class="small">되돌릴 수 없어요. 서버의 기술 기록과 예비 사본은 약 7일 안에 자동으로 지워져요.</p>
+
+    <h2>지워지지 않는 것</h2>
+    <ul>
+      <li><b>휴대폰 안의 명함.</b> 직접 지우거나 앱을 삭제할 때까지 남아 있어요.</li>
+      <li><b>Meetmory Pro 구독.</b> Apple이나 Google이 관리해요. App Store나 Google Play에서 따로 해지해 주세요.</li>
+      <li><b>Google · Apple 계정.</b> Meetmory 계정만 지워져요.</li>
+    </ul>
+
+    <h2>일부만 지우고 싶다면</h2>
+    <p>계정은 그대로 두어도 돼요. 앱에서 명함을 열고 <b>이 명함 삭제</b>를 누르세요. 로그인해 있으면 계정에서도 지워져요.</p>
+
+    <p class="small"><a href="./?lang=ko">개인정보처리방침</a></p>
+  </main>
+
+  <footer>© 2026 WONDER MAKER. ALL RIGHTS RESERVED.</footer>
+</div>
+<script>
+/* 주소 뒤에 ?lang=ko 를 붙이면 한국어로 열려요 */
+function show(lang) {
+  ["en", "ko"].forEach(function (l) { document.getElementById(l).hidden = l !== lang; });
+  document.documentElement.lang = lang;
+  document.title = lang === "ko" ? "Meetmory — 계정 삭제하기" : "Meetmory — Delete your account";
+  document.querySelectorAll(".lang-switch button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.lang === lang)); });
+}
+document.querySelectorAll(".lang-switch button").forEach(function (b) { b.addEventListener("click", function () { show(b.dataset.lang); }); });
+show(new URLSearchParams(location.search).get("lang") === "ko" ? "ko" : "en");
+</script>
+</body>
+</html>
